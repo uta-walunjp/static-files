@@ -1,0 +1,77 @@
+/* This is Nintex Global CSS file for the Nintex forms. */
+
+/* Toggle OFF */
+.nx-checkbox-toggle input[type="checkbox"]:not(:checked) +
+.nx-checkbox-toggle-container .nx-checkbox-toggle-groove {
+    background-color: #fff;
+    border: 1.5px solid #000;
+}
+
+/* Toggle knob OFF */
+.nx-checkbox-toggle input[type="checkbox"]:not(:checked) +
+.nx-checkbox-toggle-container .nx-checkbox-toggle-knob {
+    background-color: #000;
+}
+
+/* icon inside the toggle */
+.nx-checkbox-toggle input[type="checkbox"]:not(:checked) +
+.nx-checkbox-toggle-container mat-icon {
+    fill: #000;
+}
+
+/* Toggle ON */
+.nx-checkbox-toggle input[type="checkbox"]:checked +
+.nx-checkbox-toggle-container .nx-checkbox-toggle-groove {
+    background-color: #000;
+    border-color: #000;
+}
+
+/* Toggle knob ON */
+.nx-checkbox-toggle input[type="checkbox"]:checked +
+.nx-checkbox-toggle-container .nx-checkbox-toggle-knob {
+    background-color: #fff;
+}
+
+/*  icon inside the toggle */
+.nx-checkbox-toggle input[type="checkbox"]:checked +
+.nx-checkbox-toggle-container mat-icon {
+    fill: #fff;
+}
+
+/* Primary button styling */
+[dir] .nx-theme-styles .nx-theme-form .nx-theme-button-1 { 
+  background-color: #CB4B14; 
+  color: white; 
+  border-color: #CB4B14;
+  font-size: 1.2em; 
+  font-weight: 700; 
+  width: 100%; 
+}
+ 
+[dir] .nx-theme-styles:hover .nx-theme-form:hover .nx-theme-button-1:hover { 
+  background-color: white; 
+  color: #CB4B14; 
+  border-color: #CB4B14;
+  font-size: 1.2em; 
+  font-weight: 700; 
+  width: 100%; 
+}
+/* End - Primary button styling */
+ 
+/* Secondary button styling */
+[dir] .nx-theme-styles .nx-theme-form .nx-theme-button-2 { 
+ background-color: #CB4B14; 
+  color: white; 
+  border-color: #CB4B14;
+  font-size: 1.2em; 
+  font-weight: 700; 
+}
+ 
+[dir] .nx-theme-styles:hover .nx-theme-form:hover .nx-theme-button-2:hover { 
+ background-color: white; 
+  color: #CB4B14; 
+  border-color: #CB4B14;
+  font-size: 1.2em; 
+  font-weight: 700; 
+}
+/* End - Secondary button styling */
